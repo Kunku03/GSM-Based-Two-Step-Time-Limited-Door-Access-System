@@ -36,7 +36,7 @@ After successful verification, the controller operates the door mechanism throug
 
 The following diagram uses a different layout from the reference diagram while representing the same system components and signal flow.
 
-![SecureEntry OTP System Block Diagram](SecureEntry_OTP_Block_Diagram.png)
+![Hardware Block Diagram](742ce5ac-46e6-41b8-bb5c-e85c0de61b46.jpeg)
 
 ## ⚙️ System Architecture
 
