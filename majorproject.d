@@ -1,1 +1,0 @@
-majorproject.o: majorproject.c
