@@ -37,7 +37,9 @@ The system integrates an LPC2148 ARM7 microcontroller, GSM module, LCD display, 
 
 ## 🏗️ Block Diagram
 
-![SecureEntry OTP Block Diagram](./SecureEntry_OTP_Block_Diagram.png)
+## 🏗️ Block Diagram
+
+![SecureEntry OTP Block Diagram](./742ce5ac-46e6-41b8-bb5c-e85c0de61b46.jpeg)
 
 ## ⚙️ System Architecture
 
