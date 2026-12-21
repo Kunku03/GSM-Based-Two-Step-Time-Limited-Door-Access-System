@@ -35,7 +35,6 @@ The system integrates an LPC2148 ARM7 microcontroller, GSM module, LCD display, 
 - To prevent unauthorized access through OTP verification.
 - To improve security and reliability in door access systems.
 
-## 🏗️ Block Diagram
 
 ## 🏗️ Block Diagram
 
