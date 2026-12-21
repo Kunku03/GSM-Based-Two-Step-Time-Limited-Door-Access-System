@@ -38,7 +38,7 @@ The system integrates an LPC2148 ARM7 microcontroller, GSM module, LCD display, 
 
 ## 🏗️ Block Diagram
 
-![SecureEntry OTP Block Diagram](./742ce5ac-46e6-41b8-bb5c-e85c0de61b46.jpeg)
+https://github.com/Kunku03/GSM-Based-Two-Step-Time-Limited-Door-Access-System/blob/main/Screenshot_20261221_141937.jpg
 
 ## ⚙️ System Architecture
 
