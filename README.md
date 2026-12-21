@@ -38,8 +38,8 @@ The system integrates an LPC2148 ARM7 microcontroller, GSM module, LCD display, 
 
 ## 🏗️ Block Diagram
 
-https://github.com/Kunku03/GSM-Based-Two-Step-Time-Limited-Door-Access-System/blob/main/Screenshot_20261221_141937.jpg
 
+![GSM Based Two-Step Time-Limited Door Access System](https://github.com/Kunku03/GSM-Based-Two-Step-Time-Limited-Door-Access-System/blob/main/Screenshot_20261221_141937.jpg)
 ## ⚙️ System Architecture
 
 The system consists of the following components:
